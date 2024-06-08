@@ -7,7 +7,7 @@ You can find your Recipes in mcfolder/config/sockets_recipes
 Example: How to add a **Toaster Recipe**:
 1. Open toaster_recipes.json
 2. [Make the Content Human Readable](https://jsonformatter.org/json-pretty-print) by pasting toaster_recipes.json's content into the Left Text Field. After that click "Make Pretty"
-3. Copy from Left Formatted Side and Paste again into toaster_recipes.json -> Now you are able to read this better.
+3. Copy from Right Formatted Side and Paste again into toaster_recipes.json -> Now you are able to read this better.
 4. It Should Look Like: 
 
 ```json
