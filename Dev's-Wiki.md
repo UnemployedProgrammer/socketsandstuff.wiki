@@ -40,9 +40,48 @@ Example: How to add a **Toaster Recipe**:
       "count": 1,
       "nbt": "{}"
     }
-  }
+}
 ```
 
-6. You can change the in and out item to your custom namespace and id.
+6. It should look like:
+```json
+[
+  {
+    "in": {
+      "item": "minecraft:bread",
+      "count": 1,
+      "nbt": "{}"
+    },
+    "out": {
+      "item": "sockets:toasted_bread",
+      "count": 1,
+      "nbt": "{}"
+    }
+  },
+  {
+    "in": {
+      "item": "customnamespace:customitem1",
+      "count": 1,
+      "nbt": "{}"
+    },
+    "out": {
+      "item": "customnamespace:customitem1",
+      "count": 1,
+      "nbt": "{}"
+    }
+  }
+]
+```
+
+
+7. You can change the in and out item to your custom namespace and id.
+8. Optionally Change the Count and NBT.
+9. Repeat for Every Recipe.
+10. Try in game.
+11. Done
+
+**NOTE: Toaster Ignore Count and NBT-Data**
+
+
 
 
