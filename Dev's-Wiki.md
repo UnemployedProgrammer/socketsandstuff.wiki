@@ -1,6 +1,6 @@
 # For Devs/Modpack Makers
 
-## Custom Recipes (Modpack)
+## Custom Recipes (Modpack) [Will be Deprecated!]
 
 You can find your Recipes in mcfolder/config/sockets_recipes
 
